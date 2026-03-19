@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HubX - Apps, Movies & Music</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(45deg,#3b82f6,#9333ea);
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #1e293b;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 15px;
+}
+.item {
+  background: #334155;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+button {
+  background: #3b82f6;
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e293b;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>HubX</h1>
+<p>Apps • Movies • Music • Earn Money</p>
+</header>
+
+<nav>
+<a href="#apps">Apps</a>
+<a href="#movies">Movies</a>
+<a href="#music">Music</a>
+<a href="#earn">Earn</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="apps">
+<h2>Popular Apps</h2>
+<div class="grid">
+<div class="item">Instagram<br><button onclick="visit()">Open</button></div>
+<div class="item">YouTube<br><button onclick="visit()">Open</button></div>
+<div class="item">WhatsApp<br><button onclick="visit()">Open</button></div>
+</div>
+</div>
+
+<div class="card" id="movies">
+<h2>Watch Movies</h2>
+<div class="grid">
+<div class="item">Netflix<br><button onclick="visit()">Watch</button></div>
+<div class="item">Amazon Prime<br><button onclick="visit()">Watch</button></div>
+<div class="item">Disney+<br><button onclick="visit()">Watch</button></div>
+</div>
+</div>
+
+<div class="card" id="music">
+<h2>Listen Music</h2>
+<div class="grid">
+<div class="item">Spotify<br><button onclick="visit()">Listen</button></div>
+<div class="item">Apple Music<br><button onclick="visit()">Listen</button></div>
+<div class="item">JioSaavn<br><button onclick="visit()">Listen</button></div>
+</div>
+</div>
+
+<div class="card" id="earn">
+<h2>Earn Money</h2>
+<p>Ways to earn:</p>
+<ul>
+<li>Affiliate Links (earn when users click & signup)</li>
+<li>Ads (Google AdSense)</li>
+<li>Premium Membership</li>
+</ul>
+<button onclick="earn()">Start Earning</button>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 HubX | Made by Aryan</p>
+</footer>
+
+<script>
+function visit(){
+  alert("This will redirect to the app/website. You can add real affiliate links here.");
+}
+function earn(){
+  alert("Integrate ads or affiliate systems to start earning money.");
+}
+</script>
+
+</body>
+</html>
